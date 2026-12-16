@@ -1,0 +1,188 @@
+# Configuração do Pages CMS (https://app.pagescms.org)
+# Define o que pode ser editado pelo painel, sem mexer em código.
+
+media:
+  - name: fotos
+    label: Fotos e imagens
+    input: assets/img
+    output: /assets/img
+    extensions: [jpg, jpeg, png, webp, svg]
+    rename: safe
+    maxsize: 3MB
+
+content:
+  - name: equipe
+    label: Equipe
+    type: file
+    path: content/equipe.json
+    list: true
+    fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: titulacao
+        label: Titulação
+        type: string
+        description: "Ex.: Doutor em Matemática (UFG). Comece com 'Doutor' ou 'Doutora' para contar como professor doutor."
+      - name: descricao
+        label: Descrição curta
+        type: text
+      - name: lattes
+        label: Link do Currículo Lattes
+        type: string
+      - name: foto
+        label: Foto
+        type: image
+        description: "Qualquer foto serve: o site recorta em quadrado automaticamente. Prefira fotos com o rosto bem iluminado e pelo menos 600 px de largura."
+        options:
+          media: fotos
+          path: assets/img
+      - name: enquadramento
+        label: Enquadramento da foto
+        type: select
+        default: Topo
+        description: "Qual parte da foto fica visível no recorte quadrado. 'Topo' funciona para a maioria dos retratos."
+        options:
+          values: [Topo, Centro, Base]
+
+  - name: reconhecimentos
+    label: Reconhecimentos
+    type: file
+    path: content/reconhecimentos.json
+    list: true
+    fields:
+      - name: ano
+        label: Ano
+        type: string
+        required: true
+      - name: titulo
+        label: Prêmio
+        type: string
+        required: true
+      - name: evento
+        label: Evento ou instituição
+        type: string
+      - name: descricao
+        label: Descrição (opcional)
+        type: text
+      - name: premiados
+        label: Premiados
+        type: string
+      - name: foto
+        label: Foto
+        type: image
+        description: "A foto aparece inteira, sobre um fundo desfocado dela mesma. Fotos em pé ou deitadas funcionam."
+        options:
+          media: fotos
+          path: assets/img
+      - name: descricao_foto
+        label: Descrição da foto (para leitores de tela)
+        type: string
+
+  - name: projetos
+    label: Projetos
+    type: file
+    path: content/projetos.json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: setor
+        label: Setor (aparece acima do título)
+        type: string
+      - name: filtro
+        label: Filtros
+        type: select
+        description: "Em quais botões de filtro o projeto aparece."
+        options:
+          multiple: true
+          values: [Saúde, Agronegócio, Educação, Software, Matemática]
+      - name: tipo_parceiro
+        label: Tipo de vínculo
+        type: string
+        description: "Ex.: Fomento, Parceiro, Instituição, Publicação."
+      - name: parceiro
+        label: Fomento ou parceiro
+        type: string
+      - name: situacao
+        label: Situação
+        type: string
+        description: "Ex.: Em andamento, Concluído em 2026."
+      - name: resumo
+        label: Resumo do card
+        type: text
+      - name: detalhes
+        label: Texto do "Saiba mais"
+        type: rich-text
+        options:
+          media: fotos
+          path: assets/img
+
+  - name: areas
+    label: Áreas de atuação
+    type: file
+    path: content/areas.json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: aplicacoes
+        label: Aplicações
+        type: string
+        list: true
+
+  - name: apoio
+    label: Apoio (logos)
+    type: file
+    path: content/apoio.json
+    list: true
+    fields:
+      - name: nome
+        label: Instituição
+        type: string
+        required: true
+      - name: logo
+        label: Logo
+        type: image
+        options:
+          media: fotos
+          path: assets/img
+
+  - name: site
+    label: Abertura e contato
+    type: file
+    path: content/site.json
+    fields:
+      - name: titulo
+        label: Título da abertura
+        type: string
+      - name: apresentacao
+        label: Texto de apresentação
+        type: text
+      - name: destaque
+        label: Frase de destaque (deixe vazio para esconder)
+        type: text
+      - name: coordenacao
+        label: Coordenação
+        type: string
+      - name: email
+        label: E-mail de contato
+        type: string
+      - name: whatsapp
+        label: WhatsApp (só números, com 55 e DDD)
+        type: string
+        description: "Ex.: 5562912345678"
+      - name: telefone
+        label: Telefone
+        type: string
+      - name: endereco
+        label: Endereço
+        type: text

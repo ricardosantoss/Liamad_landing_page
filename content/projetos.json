@@ -1,0 +1,134 @@
+[
+  {
+    "titulo": "Codex.AI: codificação automática de diagnósticos pela CID-10",
+    "setor": "Saúde",
+    "filtro": [
+      "Saúde"
+    ],
+    "tipo_parceiro": "Fomento",
+    "parceiro": "FAPEG",
+    "situacao": "Em andamento",
+    "resumo": "Este projeto de pesquisa, desenvolvimento e inovação desenvolve uma plataforma de inteligência artificial que sugere códigos CID-10 a partir de textos clínicos em português, com apoio à revisão do codificador.",
+    "detalhes": "### Contexto\n\nA CID-10 tem cerca de 14 mil códigos, e a mesma condição clínica pode ser descrita de formas muito diferentes por profissionais distintos. A codificação manual inconsistente afeta estatísticas de saúde, faturamento e gestão hospitalar.\n\n### O que está sendo desenvolvido\n\n- Modelos de linguagem e arquiteturas multiagente para predição de códigos em textos clínicos em português.\n- Agregação de rankings de diferentes modelos com métodos de decisão em grupo.\n- Comparação sistemática entre modelos de linguagem e codificadores humanos em notas clínicas obstétricas.\n\n### Resultados e reconhecimentos\n\n- 2º lugar no Prêmio Goiás Aberto para Inteligência Artificial (GO.IA, 2026), com R$ 300 mil de fomento da FAPEG.\n- Prêmio de Melhor Artigo Curto no SBCAS 2024.\n- Programa de computador registrado.\n\n### Equipe\n\nCoordenação: Ricardo da Silva Santos."
+  },
+  {
+    "titulo": "Rota do Pescado: linha de base de dados para a piscicultura",
+    "setor": "Agronegócio",
+    "filtro": [
+      "Agronegócio"
+    ],
+    "tipo_parceiro": "Parceiro",
+    "parceiro": "MAPA",
+    "situacao": "Em andamento",
+    "resumo": "Este projeto constrói uma linha de base reprodutível com dados públicos sobre a produção aquícola e a pesca no Amapá, em Goiás e no Rio de Janeiro, e orienta a coleta de dados em campo.",
+    "detalhes": "### Contexto\n\nO planejamento de políticas para a cadeia do pescado depende de informação municipal confiável sobre produção, pescadores, comércio exterior e infraestrutura, hoje dispersa em diferentes fontes oficiais.\n\n### O que foi feito\n\n- Extração, tratamento e integração de bases públicas para os 354 municípios dos três estados.\n- Painel municipal integrado, séries estaduais da aquicultura e manifesto de fontes com data de acesso e verificação de integridade.\n- Priorização de 12 municípios por estado para o desenho da coleta de dados primários.\n- Relatório técnico e testes automatizados de qualidade dos dados.\n\n  \n\n![Produção aquícola de peixes no Amapá, em Goiás e no Rio de Janeiro, 2015 a 2024](/assets/img/pescado.jpg)\n\n*Produção aquícola de peixes, em toneladas, segundo a Pesquisa da Pecuária Municipal (IBGE).*\n\n### Parceiro\n\nMinistério da Agricultura e Pecuária (MAPA).\n\n### Equipe\n\nRicardo da Silva Santos (equipe de dados) e colaboradores do IFG."
+  },
+  {
+    "titulo": "Inteligência artificial e análise preditiva no DATASUS",
+    "setor": "Saúde pública",
+    "filtro": [
+      "Saúde"
+    ],
+    "tipo_parceiro": "Fomento",
+    "parceiro": "PROAPP/IFG",
+    "situacao": "Em andamento (2026)",
+    "resumo": "Este projeto aplica análise de componentes principais e aprendizado de máquina a bases do DATASUS para construir modelos preditivos de apoio à gestão em saúde pública.",
+    "detalhes": "### Objetivo\n\nDesenvolver modelos preditivos a partir de dados do Sistema Único de Saúde, combinando redução de dimensionalidade por análise de componentes principais (PCA) e algoritmos de aprendizado de máquina.\n\n### Fomento\n\nProjeto selecionado no edital PROAPP/IFG de 2026.\n\n### Equipe\n\nCoordenação: Márcio Dias de Lima."
+  },
+  {
+    "titulo": "Mineração de dados para o agronegócio",
+    "setor": "Agronegócio",
+    "filtro": [
+      "Agronegócio"
+    ],
+    "tipo_parceiro": "Parceiro",
+    "parceiro": "MAPA/SDI",
+    "situacao": "Em andamento",
+    "resumo": "Este projeto, desenvolvido pelo IFG em parceria com o Ministério da Agricultura e Pecuária (MAPA/SDI), aplica mineração de dados a informações do setor agropecuário.",
+    "detalhes": "### Objetivo\n\nAplicar técnicas de mineração de dados e aprendizado de máquina a bases do setor agropecuário para apoiar a formulação e o acompanhamento de políticas públicas.\n\n### Equipe\n\nMárcio Dias de Lima."
+  },
+  {
+    "titulo": "Seleção de equipamentos para o laboratório maker LAMMAF",
+    "setor": "Educação",
+    "filtro": [
+      "Educação"
+    ],
+    "tipo_parceiro": "Instituição",
+    "parceiro": "LAMMAF, IFG",
+    "situacao": "Concluído em 2026",
+    "resumo": "Este estudo combina o método multicritério PROMETHEE II e programação inteira binária para definir a carteira de equipamentos de um laboratório maker com orçamento limitado.",
+    "detalhes": "### Contexto\n\nA criação do Laboratório Maker de Matemática e Física (LAMMAF), no IFG Câmpus Goiânia, exigiu um critério transparente para decidir quais equipamentos adquirir com recursos limitados.\n\n### Metodologia\n\nVinte equipamentos candidatos foram avaliados em onze critérios, entre eles custo de aquisição, vida útil, cursos atendidos, facilidade de operação, potencial de inovação, custo de manutenção e impacto em ensino e pesquisa. O PROMETHEE II produziu o ranking completo, e um modelo de programação inteira binária escolheu a combinação de maior benefício dentro do orçamento.\n\n### Resultados\n\n- **20** equipamentos avaliados\n- **11** critérios\n- **16** equipamentos selecionados\n- **R$ 92 mil** investidos, de um orçamento de R$ 100 mil\n\n### Reconhecimento\n\n2º lugar na Poster Competition (categoria Computing) do 12th ICACIT Symposium, na Pontificia Universidad Católica de Chile, em 2026.\n\n### Equipe\n\nMarluce Roberta Camargo Barbosa, Luciano Duarte da Silva, Uender Barbosa de Souza, Márcio Dias de Lima e Ricardo da Silva Santos."
+  },
+  {
+    "titulo": "Chatbot educacional e desempenho em Cálculo I",
+    "setor": "Educação",
+    "filtro": [
+      "Educação"
+    ],
+    "tipo_parceiro": "Dados",
+    "parceiro": "IV WAPLA, CBIE 2026",
+    "situacao": "Concluído em 2026",
+    "resumo": "Este estudo investiga se o momento da primeira interação do estudante com um chatbot educacional permite antecipar o desempenho em Cálculo Diferencial e Integral I.",
+    "detalhes": "### Objetivo\n\nAvaliar, com dados reais de interação de estudantes com o chatbot educacional EDU, se o momento do primeiro uso da ferramenta está associado ao desempenho final em Cálculo Diferencial e Integral I, abrindo caminho para alertas precoces de risco acadêmico.\n\n### Reconhecimento\n\n2º lugar na Competição 1 (Interações do EDU) do IV Workshop de Aplicações Práticas de Learning Analytics (WAPLA), no Congresso Brasileiro de Informática na Educação, em 2026.\n\n### Equipe\n\nMarluce Roberta Camargo Barbosa, Márcio Dias de Lima, Uender Barbosa de Souza e Ricardo da Silva Santos."
+  },
+  {
+    "titulo": "Chuva e irradiação solar com a transformada de Hilbert-Huang",
+    "setor": "Clima e energia",
+    "filtro": [
+      "Agronegócio"
+    ],
+    "tipo_parceiro": "Instituição",
+    "parceiro": "IFG, iniciação científica",
+    "situacao": "Em andamento",
+    "resumo": "Esta pesquisa aplica a transformada de Hilbert-Huang a séries históricas de precipitação e irradiação solar para identificar ciclos e variações ao longo do tempo.",
+    "detalhes": "### Objetivo\n\nDecompor séries climáticas não estacionárias em modos intrínsecos e analisar suas frequências e amplitudes ao longo do tempo, com aplicações em planejamento agrícola e em energia solar.\n\n### Produção\n\nBarbosa, M. R. C.; Souza, U. B. Investigando os padrões da precipitação em Goiânia com a transformada de Hilbert-Huang. 13º Encontro de Educação Matemática (EnEMAT), 2026.\n\n### Equipe\n\nMarluce Roberta Camargo Barbosa (PIBIC/PIBITI) e Uender Barbosa de Souza (orientador)."
+  },
+  {
+    "titulo": "Detecção acústica de pragas agrícolas",
+    "setor": "Agronegócio",
+    "filtro": [
+      "Agronegócio"
+    ],
+    "tipo_parceiro": "Publicação",
+    "parceiro": "Computers and Electronics in Agriculture",
+    "situacao": "Publicado em 2022",
+    "resumo": "Esta pesquisa utiliza a decomposição em modos empíricos para identificar, a partir do som, a presença de uma espécie de cigarra-praga em lavouras.",
+    "detalhes": "### Objetivo\n\nDesenvolver um método de detecção acústica de cigarras-praga com base na decomposição em modos empíricos (EMD), viabilizando o monitoramento automático de lavouras com sensores de baixo custo.\n\n### Publicação\n\nSouza, U. B.; Escola, J. P. L.; Maccagnan, D. H. B.; Brito, L. C.; Guido, R. C. Empirical mode decomposition applied to acoustic detection of a cicadid pest. *Computers and Electronics in Agriculture*, v. 199, 2022.\n\n### Pesquisador\n\nUender Barbosa de Souza."
+  },
+  {
+    "titulo": "Beach Replay: replay instantâneo para esportes de areia",
+    "setor": "Software",
+    "filtro": [
+      "Software"
+    ],
+    "tipo_parceiro": "Titularidade",
+    "parceiro": "IFG",
+    "situacao": "Registrado no INPI em 2026",
+    "resumo": "Aplicativo Android, registrado no INPI pelo IFG, que grava continuamente as partidas e salva o lance recente com um toque, pelo botão de volume ou por comando de voz.",
+    "detalhes": "### Funcionalidades\n\n- Gravação contínua com salvamento dos últimos 15, 30 ou 45 segundos.\n- Acionamento por toque na tela, botões físicos de volume ou comando de voz (“salvar”).\n- Confirmação sonora e luminosa a cada jogada salva.\n- Logotipo da arena e banners de patrocinadores configuráveis no próprio aplicativo.\n- Galeria interna e compartilhamento direto pelo WhatsApp.\n\n### Propriedade intelectual\n\nPrograma de computador registrado no Instituto Nacional da Propriedade Industrial (INPI), processo nº BR512026010221-9. Titular: Instituto Federal de Goiás. Certificado expedido em 10/11/2026.\n\n### Autores\n\nUender Barbosa de Souza, Ricardo da Silva Santos, Márcio Dias de Lima e Marluce Roberta Camargo Barbosa."
+  },
+  {
+    "titulo": "Séries de Hilbert de álgebras associadas a grafos orientados",
+    "setor": "Matemática",
+    "filtro": [
+      "Matemática"
+    ],
+    "tipo_parceiro": "Publicação",
+    "parceiro": "Journal of Algebraic Combinatorics",
+    "situacao": "Publicado em 2025",
+    "resumo": "Esta pesquisa estuda álgebras associadas a grafos orientados em camadas, calculando suas séries de Hilbert por cohomologia de conjuntos parcialmente ordenados e a ação de seus grupos de automorfismos.",
+    "detalhes": "### Objetivo\n\nDescrever invariantes algébricos de grafos orientados em camadas, em particular as séries de Hilbert das álgebras associadas e as funções geradoras de traço graduadas da ação dos grupos de automorfismos desses grafos.\n\n### Publicações\n\n- Fernandes, K. V.; Vasconcelos, J. E. S. Hilbert series of certain layered directed graphs via poset cohomology. *Journal of Algebraic Combinatorics*, v. 62, 2025.\n- Vasconcelos, J. E. S.; Lima, M. D.; Fernandes, K. V. Graded trace generating functions of Aut(Γ<sub>*K*<sub>n</sub></sub>) acting on A(Γ<sub>*K*<sub>n</sub></sub>). *Journal of Algebra and Its Applications*, v. 24, n. 6, 2550150, 2025. [doi:10.1142/S0219498825501506](https://doi.org/10.1142/S0219498825501506)\n\n### Equipe\n\nJosé Eder Salvador de Vasconcelos, Karoline Victor Fernandes e Márcio Dias de Lima."
+  },
+  {
+    "titulo": "Plataforma de gestão do grupo de pesquisa",
+    "setor": "Software",
+    "filtro": [
+      "Software"
+    ],
+    "tipo_parceiro": "Uso interno",
+    "parceiro": "GPMAT",
+    "situacao": "Em uso",
+    "resumo": "Sistema desenvolvido pelo grupo para acompanhar projetos, orientações, prazos, tarefas compartilhadas e produção científica dos pesquisadores e estudantes.",
+    "detalhes": "### Objetivo\n\nCentralizar em um único sistema os projetos, as orientações, os prazos, as tarefas compartilhadas e a produção científica do grupo de pesquisa."
+  }
+]
