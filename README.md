@@ -36,8 +36,3 @@ python3 -m http.server 8000
 - **Equipe:** seção `id="equipe"`; fotos em `assets/img/p_*.jpg` (quadradas, 340×340).
 - **Contato:** seção `id="contato"` e rodapé.
 
-## Pendências de conteúdo
-
-- Foto da Profa. Karoline Victor Fernandes.
-- Projeto com o MAPA/SDI: nome oficial, vigência e resultados.
-- Projeto DATASUS: bases utilizadas e resultados parciais.
