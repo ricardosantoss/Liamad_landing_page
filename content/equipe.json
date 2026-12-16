@@ -1,0 +1,58 @@
+[
+  {
+    "nome": "Márcio Dias de Lima",
+    "titulacao": "Doutor em Ciência da Computação (UFG)",
+    "descricao": "Coordenador do laboratório, líder do GPMAT e coordenador da Especialização em Matemática. Aprendizado de máquina, mineração de dados e otimização.",
+    "lattes": "http://lattes.cnpq.br/0871622130269869",
+    "foto": "/assets/img/p_marcio.jpg",
+    "enquadramento": "Topo"
+  },
+  {
+    "nome": "Ricardo da Silva Santos",
+    "titulacao": "Doutor em Matemática Aplicada (UNICAMP)",
+    "descricao": "Coordenador do projeto Codex.AI. Modelos de linguagem em saúde, decisão multicritério e otimização.",
+    "lattes": "http://lattes.cnpq.br/7349550255865169",
+    "foto": "/assets/img/p_ricardo.jpg",
+    "enquadramento": "Topo"
+  },
+  {
+    "nome": "Uender Barbosa de Souza",
+    "titulacao": "Doutor em Engenharia Elétrica e de Computação (UFG)",
+    "descricao": "Pesquisador do CEIA/UFG. Processamento de sinais, transformada de Hilbert-Huang e aprendizado de máquina.",
+    "lattes": "http://lattes.cnpq.br/1814694796457722",
+    "foto": "/assets/img/p_uender.jpg",
+    "enquadramento": "Topo"
+  },
+  {
+    "nome": "José Eder Salvador de Vasconcelos",
+    "titulacao": "Doutor em Matemática (UFG)",
+    "descricao": "Álgebra, teoria dos grafos, séries de Hilbert e combinatória algébrica.",
+    "lattes": "http://lattes.cnpq.br/4671065661357559",
+    "foto": "/assets/img/p_eder2.jpg",
+    "enquadramento": "Topo"
+  },
+  {
+    "nome": "Thiago VedoVatto",
+    "titulacao": "Doutor em Estatística (UFPE)",
+    "descricao": "Professor do IFG Câmpus Jataí. Estatística aplicada, séries temporais com memória longa e distribuições de cauda pesada.",
+    "lattes": "http://lattes.cnpq.br/1555798555635250",
+    "foto": "/assets/img/p_thiago.jpg",
+    "enquadramento": "Topo"
+  },
+  {
+    "nome": "Karoline Victor Fernandes",
+    "titulacao": "Doutora em Matemática (UFG)",
+    "descricao": "Geometria diferencial, superfícies no espaço hiperbólico e combinatória algébrica de grafos orientados.",
+    "lattes": "http://lattes.cnpq.br/1009292729883066",
+    "foto": "",
+    "enquadramento": "Topo"
+  },
+  {
+    "nome": "Marluce Roberta Camargo Barbosa",
+    "titulacao": "Licencianda em Matemática, iniciação científica",
+    "descricao": "Séries de chuva e irradiação solar, métodos multicritério e dados educacionais. Premiada no ICACIT Symposium e no IV WAPLA em 2026.",
+    "lattes": "http://lattes.cnpq.br/3963998510548048",
+    "foto": "/assets/img/p_marluce.jpg",
+    "enquadramento": "Topo"
+  }
+]

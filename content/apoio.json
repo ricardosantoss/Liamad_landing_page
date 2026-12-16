@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "Instituto Federal de Goiás, Câmpus Goiânia",
+    "logo": "/assets/img/ifg_full.png"
+  },
+  {
+    "nome": "FAPEG, Fundação de Amparo à Pesquisa do Estado de Goiás",
+    "logo": "/assets/img/fapeg.png"
+  },
+  {
+    "nome": "CRIAR, Polo de Inovação do IFG",
+    "logo": "/assets/img/criar.png"
+  },
+  {
+    "nome": "CITE, Centro de Inovação Tecnológica do IFG",
+    "logo": "/assets/img/cite.png"
+  },
+  {
+    "nome": "Codex.AI",
+    "logo": "/assets/img/codex.png"
+  }
+]

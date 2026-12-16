@@ -1,0 +1,65 @@
+[
+  {
+    "ano": "2026",
+    "titulo": "2º lugar no Prêmio Goiás Aberto para Inteligência Artificial (GO.IA)",
+    "evento": "Fundação de Amparo à Pesquisa do Estado de Goiás (FAPEG)",
+    "descricao": "O projeto Codex.AI, de codificação automática de diagnósticos pela CID-10, recebeu R$ 300 mil em fomento.",
+    "premiados": "Ricardo da Silva Santos, coordenador do projeto",
+    "foto": "/assets/img/r_goia.jpg",
+    "descricao_foto": "Ricardo da Silva Santos com o cheque do 2º lugar no prêmio GO.IA, no Hub Goiás"
+  },
+  {
+    "ano": "2026",
+    "titulo": "2º lugar na Poster Competition, categoria Computing",
+    "evento": "12th ICACIT Symposium, Pontificia Universidad Católica de Chile",
+    "descricao": "Seleção de equipamentos para o laboratório maker LAMMAF, do IFG, com PROMETHEE II e programação inteira binária.",
+    "premiados": "Marluce R. C. Barbosa, com Márcio D. Lima, Uender B. Souza, Ricardo S. Santos e Luciano D. Silva",
+    "foto": "/assets/img/r_icacit.jpg",
+    "descricao_foto": "Marluce Barbosa com o certificado do ICACIT Symposium, em Santiago do Chile"
+  },
+  {
+    "ano": "2026",
+    "titulo": "2º lugar na Competição 1 (Interações do EDU)",
+    "evento": "IV WAPLA, no Congresso Brasileiro de Informática na Educação (CBIE)",
+    "descricao": "O momento da primeira interação com um chatbot educacional como preditor do desempenho em Cálculo I.",
+    "premiados": "Marluce R. C. Barbosa, com Márcio D. Lima, Uender B. Souza e Ricardo S. Santos",
+    "foto": "/assets/img/r_cbie.jpg",
+    "descricao_foto": "Finalistas da Competição 1 do IV WAPLA no CBIE 2026"
+  },
+  {
+    "ano": "2026",
+    "titulo": "III Prêmio Egresso Destaque",
+    "evento": "Universidade Federal de Jataí (UFJ)",
+    "descricao": "",
+    "premiados": "Uender Barbosa de Souza",
+    "foto": "/assets/img/r_ufj.jpg",
+    "descricao_foto": "Uender Barbosa de Souza com o certificado do III Prêmio Egresso Destaque da UFJ"
+  },
+  {
+    "ano": "2024",
+    "titulo": "Menção honrosa no Prêmio Goiano de Ciência, Tecnologia e Inovação",
+    "evento": "FAPEG, categoria Pós-Graduando Destaque (Doutorado)",
+    "descricao": "",
+    "premiados": "Uender Barbosa de Souza",
+    "foto": "/assets/img/r_fapeg.jpg",
+    "descricao_foto": "Uender Barbosa de Souza com o certificado do Prêmio Goiano de Ciência, Tecnologia e Inovação"
+  },
+  {
+    "ano": "2024",
+    "titulo": "Prêmio PPGEEC/UFG de Melhores Teses de Doutorado",
+    "evento": "Programa de Pós-Graduação em Engenharia Elétrica e de Computação da UFG",
+    "descricao": "Tese sobre a transformada de Hilbert-Huang na identificação e estimativa de densidade de cigarras em lavouras de café.",
+    "premiados": "Uender Barbosa de Souza",
+    "foto": "/assets/img/r_ppgeec.jpg",
+    "descricao_foto": "Uender Barbosa de Souza com o certificado do Prêmio PPGEEC/UFG de Melhores Teses de Doutorado 2024"
+  },
+  {
+    "ano": "2024",
+    "titulo": "Melhor Artigo Curto",
+    "evento": "Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS)",
+    "descricao": "",
+    "premiados": "Ricardo da Silva Santos",
+    "foto": "/assets/img/r_sbcas.jpg",
+    "descricao_foto": "Ricardo da Silva Santos recebe o prêmio de melhor artigo curto no SBCAS 2024"
+  }
+]

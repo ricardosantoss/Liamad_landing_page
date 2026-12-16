@@ -1,0 +1,46 @@
+[
+  {
+    "titulo": "Inteligência artificial e linguagem natural",
+    "descricao": "Modelos que leem textos em português, extraem e organizam informação e mostram de onde veio cada sugestão, para que uma pessoa possa revisar.",
+    "aplicacoes": [
+      "Codificação automática de prontuários e documentos administrativos",
+      "Sistemas com vários agentes que registram a evidência de cada decisão"
+    ]
+  },
+  {
+    "titulo": "Ciência de dados e estatística",
+    "descricao": "Modelagem estatística e aprendizado de máquina para previsão, identificação de padrões e apoio à gestão.",
+    "aplicacoes": [
+      "Modelos preditivos para indicadores de saúde e de produção",
+      "Integração e limpeza de bases públicas (DATASUS, IBGE, CNES, INEP)",
+      "Séries temporais com memória longa e dados de cauda pesada",
+      "Relatórios técnicos reprodutíveis, com código e fontes documentados"
+    ]
+  },
+  {
+    "titulo": "Processamento de sinais",
+    "descricao": "Análise de sinais de áudio, sensores e séries ambientais para reduzir ruído, extrair características e detectar eventos.",
+    "aplicacoes": [
+      "Monitoramento agrícola com sensores de baixo custo",
+      "Detecção acústica de pragas",
+      "Séries de chuva e de irradiação solar"
+    ]
+  },
+  {
+    "titulo": "Pesquisa operacional e apoio à decisão",
+    "descricao": "Modelos de otimização e métodos multicritério para planejar, alocar recursos e escolher entre alternativas.",
+    "aplicacoes": [
+      "Onde instalar unidades de atendimento para cobrir mais gente",
+      "O que comprar ou priorizar quando o orçamento não cobre tudo"
+    ]
+  },
+  {
+    "titulo": "Matemática fundamental: álgebra, geometria e combinatória",
+    "descricao": "Pesquisa teórica que sustenta os modelos do laboratório: estruturas algébricas associadas a grafos, combinatória algébrica e geometria diferencial de superfícies.",
+    "aplicacoes": [
+      "Fundamentação matemática de modelos sobre redes e grafos",
+      "Contagem e estrutura em problemas combinatórios",
+      "Geometria de superfícies para modelagem computacional"
+    ]
+  }
+]
