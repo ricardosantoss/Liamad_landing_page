@@ -48,13 +48,13 @@
     "detalhes": "### Objetivo\n\nAplicar técnicas de mineração de dados e aprendizado de máquina a bases do setor agropecuário para apoiar a formulação e o acompanhamento de políticas públicas.\n\n### Equipe\n\nMárcio Dias de Lima."
   },
   {
-    "titulo": "Seleção de equipamentos para o laboratório maker LAMMAF",
+    "titulo": "Seleção de equipamentos para o laboratório maker com orçamento limitado",
     "setor": "Educação",
     "filtro": [
       "Educação"
     ],
     "tipo_parceiro": "Instituição",
-    "parceiro": "LAMMAF, IFG",
+    "parceiro": "IFG",
     "situacao": "Concluído em 2026",
     "resumo": "Este estudo combina o método multicritério PROMETHEE II e programação inteira binária para definir a carteira de equipamentos de um laboratório maker com orçamento limitado.",
     "detalhes": "### Contexto\n\nA criação do Laboratório Maker de Matemática e Física (LAMMAF), no IFG Câmpus Goiânia, exigiu um critério transparente para decidir quais equipamentos adquirir com recursos limitados.\n\n### Metodologia\n\nVinte equipamentos candidatos foram avaliados em onze critérios, entre eles custo de aquisição, vida útil, cursos atendidos, facilidade de operação, potencial de inovação, custo de manutenção e impacto em ensino e pesquisa. O PROMETHEE II produziu o ranking completo, e um modelo de programação inteira binária escolheu a combinação de maior benefício dentro do orçamento.\n\n### Resultados\n\n- **20** equipamentos avaliados\n- **11** critérios\n- **16** equipamentos selecionados\n- **R$ 92 mil** investidos, de um orçamento de R$ 100 mil\n\n### Reconhecimento\n\n2º lugar na Poster Competition (categoria Computing) do 12th ICACIT Symposium, na Pontificia Universidad Católica de Chile, em 2026.\n\n### Equipe\n\nMarluce Roberta Camargo Barbosa, Luciano Duarte da Silva, Uender Barbosa de Souza, Márcio Dias de Lima e Ricardo da Silva Santos."
