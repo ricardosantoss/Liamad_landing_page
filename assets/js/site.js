@@ -157,11 +157,6 @@
   }
 
   function montarEquipe(E) {
-    const doutores = E.filter(e => /^Dout/.test(e.titulacao || '')).length;
-    const outros = E.length - doutores;
-    $('equipe-resumo').textContent = doutores && outros
-      ? doutores + ' professores doutores e ' + outros + (outros === 1 ? ' estudante de iniciação científica.' : ' estudantes de iniciação científica.')
-      : '';
     $('lista-equipe').innerHTML = E.map(e =>
       '<article class="pessoa"><div class="foto">' +
       (e.foto ? '<img src="' + esc(e.foto) + '" alt="' + esc(e.nome) + '" loading="lazy" style="object-position:' + (POSICAO[e.enquadramento] || POSICAO.Topo) + '">' : 'Foto em breve') +
