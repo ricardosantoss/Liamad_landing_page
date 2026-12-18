@@ -5,7 +5,7 @@
     "evento": "Fundação de Amparo à Pesquisa do Estado de Goiás (FAPEG)",
     "descricao": "O projeto Codex.AI, de codificação automática de diagnósticos pela CID-10, recebeu R$ 300 mil em fomento.",
     "premiados": "Ricardo da Silva Santos, coordenador do projeto",
-    "foto": "/assets/img/r_goia.jpg",
+    "foto": "/assets/img/whatsapp-image-2026-03-27-at-13-16-53.jpeg",
     "descricao_foto": "Ricardo da Silva Santos com o cheque do 2º lugar no prêmio GO.IA, no Hub Goiás"
   },
   {
@@ -30,7 +30,6 @@
     "ano": "2026",
     "titulo": "III Prêmio Egresso Destaque",
     "evento": "Universidade Federal de Jataí (UFJ)",
-    "descricao": "",
     "premiados": "Uender Barbosa de Souza",
     "foto": "/assets/img/r_ufj.jpg",
     "descricao_foto": "Uender Barbosa de Souza com o certificado do III Prêmio Egresso Destaque da UFJ"
@@ -39,7 +38,6 @@
     "ano": "2024",
     "titulo": "Menção honrosa no Prêmio Goiano de Ciência, Tecnologia e Inovação",
     "evento": "FAPEG, categoria Pós-Graduando Destaque (Doutorado)",
-    "descricao": "",
     "premiados": "Uender Barbosa de Souza",
     "foto": "/assets/img/r_fapeg.jpg",
     "descricao_foto": "Uender Barbosa de Souza com o certificado do Prêmio Goiano de Ciência, Tecnologia e Inovação"
@@ -57,9 +55,8 @@
     "ano": "2024",
     "titulo": "Melhor Artigo Curto",
     "evento": "Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS)",
-    "descricao": "",
     "premiados": "Ricardo da Silva Santos",
-    "foto": "/assets/img/r_sbcas.jpg",
+    "foto": "/assets/img/whatsapp-image-2026-12-18-at-11-27-14.jpeg",
     "descricao_foto": "Ricardo da Silva Santos recebe o prêmio de melhor artigo curto no SBCAS 2024"
   }
 ]
